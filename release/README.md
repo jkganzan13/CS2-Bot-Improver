@@ -36,6 +36,7 @@ Don't use **Sync fork → Discard commits** on GitHub: it resets `main` to upstr
 | --- | --- | --- |
 | 2026-10-25 | 1.41.9.2 (Oct 23) | CSS v1.0.378, Metamod 1483, base v1.4.6 |
 | 2026-11-25 | Nov 23 ISource2Server change | CSS v1.0.381, base v1.4.9, BotVision bumped to 52dd6ac (new SDK) |
+| 2027-01-01 | None (plugin update) | Base v1.4.10, BotController 5d0537e, BotHider e49ee27, BotVision e3a1504, BotRandomizer 90d522d |
 
 ## Scope
 
